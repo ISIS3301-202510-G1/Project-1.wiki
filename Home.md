@@ -2,6 +2,8 @@ A continuación se presenta el canvas de aprendizaje automático.
 
 [Sección 1. Documentación del proceso de aprendizaje automático.pdf](https://github.com/user-attachments/files/18926071/Seccion.1.Documentacion.del.proceso.de.aprendizaje.automatico.pdf)
 
+Las secciones 2, 3 y 4 se encuentran en el Jupyter Notebook.
+
 # **Sección 5. Trabajo en equipo**
 
 ## 5.1. Distribución de Roles y Tareas
