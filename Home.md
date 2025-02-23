@@ -1,4 +1,5 @@
-Las secciones 2, 3 y 4 (a excepción del video) se encuentran en el Jupyter Notebook.
+Las secciones 2, 3 y 4 (a excepción del video) se encuentran en el Jupyter Notebook (archivo llamado main).
+El archivo llamado fake_news_test_tag.csv contiene las predicciones de los datos de fake_news_test.csv en la columna label.
 
 
 # **Sección 1. Documentación del proceso de aprendizaje automático**
