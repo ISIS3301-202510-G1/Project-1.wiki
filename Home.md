@@ -1,4 +1,4 @@
-Las secciones 2, 3 y 4 se encuentran en el Jupyter Notebook.
+Las secciones 2, 3 y 4 (a excepción del video) se encuentran en el Jupyter Notebook.
 
 
 # **Sección 1. Documentación del proceso de aprendizaje automático**
