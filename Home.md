@@ -4,6 +4,10 @@ A continuación se presenta el canvas de aprendizaje automático.
 
 Las secciones 2, 3 y 4 se encuentran en el Jupyter Notebook.
 
+# **Sección 4. Resultados**
+
+[Video de resultados](https://youtu.be/uG_Mbe584Zc)
+
 # **Sección 5. Trabajo en equipo**
 
 ## 5.1. Distribución de Roles y Tareas
