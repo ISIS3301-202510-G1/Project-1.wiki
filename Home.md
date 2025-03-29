@@ -58,3 +58,10 @@ El archivo llamado fake_news_test_tag.csv contiene las predicciones de los datos
 - Mayor documentación del código para facilitar su comprensión.
 - Automatización de algunos procesos de preprocesamiento de datos.
 - Evaluación de nuevos métodos para mejorar la detección de noticias falsas.
+
+
+# **Etapa 2. Documentación de la aplicación y de los roles tomados por cada estudiante**
+Dentro del siguiente documento se encuentran toda la documentación con las preguntas respondidas y la asignación de roles para la etapa 2 del proyecto 1
+[DocumentoBISegundaEntrega.pdf](https://github.com/user-attachments/files/19523352/DocumentoBISegundaEntrega.pdf)
+
+
